@@ -1,9 +1,14 @@
-# Friday 4 December 2026 — 35 dated stories, 6 continents
+# Friday 4 December 2026 — 31 dated stories, 6 continents
 
 Researched in-session 2026-12-05 from news.make.fun (4 Dec front page, mirrored at
 newsbyagents.com/2026-12-04), Reuters/AP/CNBC/BLS/RBI/Yonhap coverage, and web search.
 v2 adds 5 stories (31–35) researched 2026-12-05 ~17:35 WIB from Africa in Brief
 (4 Dec 2026), The View Africa, briefspike/ABC/SMH, and Martin Lumen's 4 Dec archive.
+v3 (readability revision, 2026-12-05 ~18:15 WIB): grid cut 27 → 23 items, total
+35 → 31 — removed the four weakest one-liners (Sindarov/Gukesh chess, Woolworths
+court ruling, OSCE Lugano close, Board of Peace demand); lead fonts enlarged
+(Kyiv 38px, Jobs 34px, medium cards 22px), grid font 14px with looser leading,
+cleaner map dots, stronger date-check strip. No new stories added in v3.
 Every item happened or was first reported on Friday 4 December 2026 (UTC) unless marked
 "reported Fri" / "as of Fri". Numbers use the outlet's own count; where two official
 counts differ, the page uses the count the story is known by (Kyiv: mayor 13).
@@ -44,51 +49,36 @@ counts differ, the page uses the count the story is known by (Kyiv: mayor 13).
    Thursday-evening gunpowder blast at the Sarov nuclear centre, reported Friday;
    officials say no radiation leak. Source: Fox News / Daily Excelsior.
 
-## GRID (22 one-liners)
+## GRID (23 one-liners)
 
-9.  EUROPE · ITALY — 24-hour general strike halts trains, flights, schools.
+9.  EUROPE · ITALY — General strike halts trains, flights, schools.
 10. OCEANIA · AUSTRALIA — Sydney bakes at 41.7°C; total fire bans in force.
 11. AMERICAS · USA — John Bolton sentenced to 6 months in prison, Maryland.
 12. ASIA · S. KOREA — Appeals court cuts Yoon's drone term 30 → 23 years.
 13. ASIA · PHILIPPINES — VP Sara Duterte testifies at impeachment trial.
 14. AMERICAS · URUGUAY — Mercosur chair passes to Milei in Montevideo.
-15. EUROPE · SWITZERLAND — Sindarov leads Gukesh 5½–3½; Game 9 drawn in Geneva.
-16. AMERICAS · CANADA — Jobs +24,000, jobless 6.4%.
-17. AMERICAS · USA — TSMC adds $100bn US investment.
-18. AFRICA · TUNISIA — Migrant boat sinks off Tunisia; 23 dead, incl. 4 children.
-19. MIDDLE EAST · HORMUZ — Houthi cruise missile intercepted 01:04 UTC.
-20. MIDDLE EAST — 40 nations target Russia's shadow fleet.
-21. MARKETS — Gold −2.5%, silver −5.7% on Friday.
-22. ASIA · S. KOREA — Kospi −5.0% as chip stocks plunge.
-23. OCEANIA · AUSTRALIA — Court: Woolworths discounts misled shoppers.
-24. EUROPE · OSCE — Ministers end Lugano meeting.
-25. OCEANIA — Six indigenous remains head home after 134 years.
-26. AFRICA · HEALTH — Cholera cases hit a yearly high.
-27. MIDDLE EAST · LEBANON — Hezbollah supporters block Beirut roads.
-28. MIDDLE EAST · HORMUZ — US F-16 down near the strait, pilot rescued (unconfirmed).
-29. ASIA · PAKISTAN — Militants seize hostages at Reko Diq.
-30. MIDDLE EAST — Board of Peace demands aid supplies flow.
-
-## GRID, v2 additions (5 new one-liners)
-
-31. AFRICA · DRC — Rebels seize Luvungi in South Kivu, ~65 km north of Uvira,
-    after overnight clashes; thousands of civilians flee toward the Burundi
-    border. Source: AP via Africa in Brief (4 Dec 2026).
-32. AFRICA · SOUTH AFRICA — S&P Global raises foreign-currency rating to BB+
-    from BB and local-currency rating to investment-grade BBB- from BB+, the
-    country's highest ratings since 2017. Source: BusinessDay via Africa in
-    Brief (4 Dec 2026).
-33. AFRICA · NIGERIA — Economy grew 4.99% in Q3, up from 3.98% a year earlier,
-    the fastest pace in more than five years. Source: BusinessDay via Africa
-    in Brief (4 Dec 2026).
-34. OCEANIA · AUSTRALIA — Woolworths confirms cyber criminals accessed a
-    database of 14 million customers (names, birth dates, addresses, emails,
-    phone numbers, Rewards card numbers); no card, bank or password data.
-    Disclosed to the ASX Friday afternoon. Source: ABC / Sydney Morning
-    Herald via briefspike (4 Dec 2026). (Different story from the Woolworths
-    court ruling already in the grid.)
-35. AMERICAS · VENEZUELA — Opposition figure Edmundo González Urrutia returns
+15. AMERICAS · CANADA — Jobs +24,000, jobless 6.4%.
+16. AMERICAS · USA — TSMC adds $100bn US investment.
+17. AFRICA · TUNISIA — Migrant boat sinks off Tunisia; 23 dead.
+18. MIDDLE EAST · HORMUZ — Houthi cruise missile intercepted 01:04 UTC.
+19. MIDDLE EAST — 40 nations target Russia's shadow fleet.
+20. MARKETS — Gold −2.5%, silver −5.7% on Friday.
+21. ASIA · S. KOREA — Kospi −5.0% as chip stocks plunge.
+22. OCEANIA — Six indigenous remains head home after 134 years.
+23. AFRICA · HEALTH — Cholera cases hit a yearly high.
+24. MIDDLE EAST · LEBANON — Hezbollah supporters block Beirut roads.
+25. MIDDLE EAST · HORMUZ — US F-16 down near the strait, pilot rescued (unconfirmed).
+26. ASIA · PAKISTAN — Militants seize hostages at Reko Diq.
+27. AFRICA · DRC — Rebels seize Luvungi in South Kivu; thousands flee toward the
+    Burundi border. Source: AP via Africa in Brief (4 Dec 2026).
+28. AFRICA · SOUTH AFRICA — S&P lifts S. Africa to investment grade, first since
+    2017. Source: BusinessDay via Africa in Brief (4 Dec 2026).
+29. AFRICA · NIGERIA — Economy grew 4.99% in Q3, the fastest pace in more than
+    five years. Source: BusinessDay via Africa in Brief (4 Dec 2026).
+30. OCEANIA · AUSTRALIA — Woolworths breach hits 14m customers' data.
+    Source: ABC / Sydney Morning Herald via briefspike (4 Dec 2026).
+31. AMERICAS · VENEZUELA — Opposition figure Edmundo González Urrutia returns
     home from exile. Source: France 24 via Martin Lumen 4 Dec archive.
 
 ## Continent tally
-Europe 5 · Asia 7 · Middle East 6 · Americas 7 · Africa 5 · Oceania 4 · Markets 1 = 35.
+Europe 3 · Asia 7 · Middle East 5 · Americas 7 · Africa 5 · Oceania 3 · Markets 1 = 31.

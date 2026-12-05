@@ -54,15 +54,17 @@
   .card h2 { font-size: 25px; line-height: 1.08; font-weight: 700; }
   .card p { font-size: 13.5px; line-height: 1.32; margin-top: 5px; color: #2c3846; }
   .card .src { font-size: 10px; color: #7a7466; margin-top: 5px; letter-spacing: 0.4px; }
-  .lead { flex: 1; height: 152px; }
-  .lead h2 { font-size: 30px; }
-  .med { flex: 1; height: 126px; }
-  .med h2 { font-size: 19.5px; line-height: 1.12; }
-  .med p { font-size: 12px; }
+  .lead { flex: 1; height: 160px; }
+  .lead h2 { font-size: 34px; }
+  .lead.hero h2 { font-size: 38px; }
+  .lead p { font-size: 14px; }
+  .med { flex: 1; height: 130px; }
+  .med h2 { font-size: 22px; line-height: 1.12; }
+  .med p { font-size: 12.5px; }
 
   /* ---------- map + continents strip ---------- */
   .strip {
-    margin-top: 8px; background: #e9e2cf; border: 1px solid #d8d0bd;
+    margin-top: 8px; background: #e7ddc2; border: 1px solid #c9bfa5;
     border-radius: 3px; height: 88px; display: flex; align-items: center;
     padding: 4px 12px; gap: 14px;
   }
@@ -71,34 +73,34 @@
   .mapcap { font-size: 9px; color: #5c5545; margin-top: 2px; letter-spacing: 0.3px; }
   .chips { flex: 1; }
   .chips .line1 {
-    font-size: 13px; font-weight: 700; letter-spacing: 1px; color: #0f2a46;
+    font-size: 15px; font-weight: 700; letter-spacing: 1.4px; color: #0f2a46;
     text-transform: uppercase; margin-bottom: 6px;
   }
   .chiprow { display: flex; flex-wrap: wrap; gap: 6px; }
   .chip {
-    font-size: 11.5px; font-weight: 700; background: #fffdf7;
-    border: 1px solid #c9bfa5; border-radius: 12px; padding: 3px 9px;
+    font-size: 12.5px; font-weight: 700; background: #fffdf7;
+    border: 1px solid #c9bfa5; border-radius: 12px; padding: 4px 10px;
   }
   .chip i {
     display: inline-block; width: 8px; height: 8px; border-radius: 50%;
     margin-right: 5px; vertical-align: 1px;
   }
-  .stripnote { font-size: 10.5px; color: #5c5545; margin-top: 6px; }
+  .stripnote { font-size: 11px; color: #5c5545; margin-top: 6px; }
 
   /* ---------- grid ---------- */
   .gridhead {
-    margin-top: 6px; font-size: 12.5px; font-weight: 700; letter-spacing: 2px;
+    margin-top: 6px; font-size: 13px; font-weight: 700; letter-spacing: 2px;
     color: #0f2a46; text-transform: uppercase;
     border-bottom: 2px solid #0f2a46; padding-bottom: 3px;
   }
   .grid { display: flex; gap: 18px; margin-top: 2px; }
   .col { flex: 1; }
   .item {
-    display: flex; gap: 7px; padding: 3px 0 2.5px 0;
-    border-bottom: 1px solid #ddd5c2; font-size: 13px; line-height: 1.22;
+    display: flex; gap: 7px; padding: 4px 0 3px 0;
+    border-bottom: 1px solid #ddd5c2; font-size: 14px; line-height: 1.3;
   }
   .item b {
-    flex: 0 0 72px; font-size: 10px; letter-spacing: 0.8px;
+    flex: 0 0 74px; font-size: 10.5px; letter-spacing: 0.8px;
     text-transform: uppercase; padding-top: 2px; font-weight: 700;
   }
   .item span { color: #22303f; }
@@ -118,7 +120,7 @@
   <div class="mast">
     <div>
       <h1 class="serif">THE WORLD IN ONE DAY</h1>
-      <div class="sub">World news front page &middot; 35 dated stories &middot; 6 continents</div>
+      <div class="sub">World news front page &middot; 31 dated stories &middot; 6 continents</div>
     </div>
     <div class="badge">
       <div class="d1">FRIDAY</div>
@@ -129,7 +131,7 @@
 
   <!-- LEAD ROW: 2 big -->
   <div class="row">
-    <div class="card lead">
+    <div class="card lead hero">
       <div class="tag eu">Europe &middot; Ukraine &middot; War</div>
       <h2 class="serif">KYIV MOURNS 13</h2>
       <p>Flags at half-mast Friday for 13 killed in the 2&ndash;3 Dec strikes; ballistic
@@ -204,12 +206,12 @@
     <div class="chips">
       <div class="line1">One day only &middot; Friday 4 December 2026 &middot; 6 continents</div>
       <div class="chiprow">
-        <span class="chip"><i style="background:#205081"></i>Europe 5</span>
+        <span class="chip"><i style="background:#205081"></i>Europe 3</span>
         <span class="chip"><i style="background:#8a2f2f"></i>Asia 7</span>
-        <span class="chip"><i style="background:#8a5a00"></i>Middle East 6</span>
+        <span class="chip"><i style="background:#8a5a00"></i>Middle East 5</span>
         <span class="chip"><i style="background:#2e6b34"></i>Americas 7</span>
         <span class="chip"><i style="background:#6b4e1e"></i>Africa 5</span>
-        <span class="chip"><i style="background:#2f6b6b"></i>Oceania 4</span>
+        <span class="chip"><i style="background:#2f6b6b"></i>Oceania 3</span>
       </div>
       <div class="stripnote">Every story on this page happened, or was first reported, on Friday 4 December 2026.</div>
     </div>
@@ -219,35 +221,31 @@
   <div class="gridhead">Also on Friday 4 December</div>
   <div class="grid">
     <div class="col">
-      <div class="item"><b class="eu">Europe</b><span><b class="num">Italy</b> &mdash; 24-hour general strike halts trains, flights, schools.</span></div>
+      <div class="item"><b class="eu">Europe</b><span><b class="num">Italy</b> &mdash; general strike halts trains, flights, schools.</span></div>
       <div class="item"><b class="oc">Oceania</b><span><b class="num">Sydney</b> bakes at 41.7&deg;C; total fire bans in force.</span></div>
       <div class="item"><b class="am">Americas</b><span><b class="num">Bolton</b> gets 6 months in prison, Maryland.</span></div>
       <div class="item"><b class="as">Asia</b><span><b class="num">Yoon</b> drone term cut 30 &rarr; 23 years on appeal.</span></div>
       <div class="item"><b class="as">Asia</b><span><b class="num">Duterte</b> testifies at impeachment trial; vote 17 Dec.</span></div>
       <div class="item"><b class="am">Americas</b><span><b class="num">Mercosur</b> chair passes to Milei in Montevideo.</span></div>
-      <div class="item"><b class="eu">Europe</b><span><b class="num">Sindarov</b> leads Gukesh 5&frac12;&ndash;3&frac12;; Game 9 drawn.</span></div>
       <div class="item"><b class="am">Americas</b><span><b class="num">Canada</b> jobs +24,000, jobless 6.4%.</span></div>
       <div class="item"><b class="am">Americas</b><span><b class="num">TSMC</b> adds $100bn US investment.</span></div>
-      <div class="item"><b class="af">Africa</b><span>Migrant boat sinks off <b class="num">Tunisia</b>; 23 dead, incl. 4 children.</span></div>
+      <div class="item"><b class="af">Africa</b><span>Migrant boat sinks off <b class="num">Tunisia</b>; 23 dead.</span></div>
       <div class="item"><b class="me">Mid. East</b><span><b class="num">Houthi</b> cruise missile intercepted 01:04 UTC.</span></div>
       <div class="item"><b class="af">Africa</b><span><b class="num">DRC</b> rebels seize Luvungi; thousands flee to Burundi.</span></div>
-      <div class="item"><b class="af">Africa</b><span><b class="num">S&amp;P</b> lifts S. Africa to investment grade, first since 2017.</span></div>
-      <div class="item"><b class="oc">Oceania</b><span><b class="num">Woolworths</b> breach hits 14m customers&rsquo; data.</span></div>
+      <div class="item"><b class="af">Africa</b><span><b class="num">S&amp;P</b> lifts S. Africa to investment grade.</span></div>
     </div>
     <div class="col">
       <div class="item"><b class="me">Mid. East</b><span><b class="num">40 nations</b> target Russia&rsquo;s shadow fleet.</span></div>
       <div class="item"><b class="mk">Markets</b><span><b class="num">Gold &minus;2.5%</b>, silver &minus;5.7% on Friday.</span></div>
       <div class="item"><b class="as">Asia</b><span><b class="num">Kospi &minus;5.0%</b> as chip stocks plunge.</span></div>
-      <div class="item"><b class="oc">Oceania</b><span>Court: <b class="num">Woolworths</b> discounts misled shoppers.</span></div>
-      <div class="item"><b class="eu">Europe</b><span><b class="num">OSCE</b> ministers end Lugano meeting.</span></div>
       <div class="item"><b class="oc">Oceania</b><span><b class="num">6 indigenous remains</b> head home after 134 years.</span></div>
       <div class="item"><b class="af">Africa</b><span><b class="num">Cholera</b> cases hit a yearly high.</span></div>
       <div class="item"><b class="me">Mid. East</b><span><b class="num">Hezbollah</b> supporters block Beirut roads.</span></div>
       <div class="item"><b class="me">Mid. East</b><span>US <b class="num">F-16</b> down near Hormuz, pilot rescued (unconfirmed).</span></div>
       <div class="item"><b class="as">Asia</b><span>Militants seize hostages at <b class="num">Reko Diq</b>.</span></div>
-      <div class="item"><b class="me">Mid. East</b><span><b class="num">Board of Peace</b> demands aid supplies flow.</span></div>
       <div class="item"><b class="af">Africa</b><span><b class="num">Nigeria</b> GDP +4.99% in Q3, fastest in over five years.</span></div>
       <div class="item"><b class="am">Americas</b><span><b class="num">Gonz&aacute;lez Urrutia</b> returns home from exile.</span></div>
+      <div class="item"><b class="oc">Oceania</b><span><b class="num">Woolworths</b> breach hits 14m customers&rsquo; data.</span></div>
     </div>
   </div>
 
@@ -290,7 +288,7 @@
     for (var c = 0; c < C; c++) {
       if (rows[r][c] === '#') {
         cx.beginPath();
-        cx.arc((c + 0.5) * dx, (r + 0.5) * dy, 1.8, 0, 6.2832);
+        cx.arc((c + 0.5) * dx, (r + 0.5) * dy, 1.5, 0, 6.2832);
         cx.fill();
       }
     }
@@ -304,9 +302,9 @@
   pins.forEach(function (p) {
     var x = (p[0] + 180) / 360 * W, y = (77 - p[1]) / 119 * H;
     cx.fillStyle = '#a61e22';
-    cx.beginPath(); cx.arc(x, y, 3.4, 0, 6.2832); cx.fill();
+    cx.beginPath(); cx.arc(x, y, 3.0, 0, 6.2832); cx.fill();
     cx.fillStyle = '#fffdf7';
-    cx.beginPath(); cx.arc(x, y, 1.4, 0, 6.2832); cx.fill();
+    cx.beginPath(); cx.arc(x, y, 1.2, 0, 6.2832); cx.fill();
   });
 })();
 </script>
