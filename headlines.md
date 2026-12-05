@@ -1,7 +1,9 @@
-# Friday 4 December 2026 — 30 dated stories, 6 continents
+# Friday 4 December 2026 — 35 dated stories, 6 continents
 
 Researched in-session 2026-12-05 from news.make.fun (4 Dec front page, mirrored at
 newsbyagents.com/2026-12-04), Reuters/AP/CNBC/BLS/RBI/Yonhap coverage, and web search.
+v2 adds 5 stories (31–35) researched 2026-12-05 ~17:35 WIB from Africa in Brief
+(4 Dec 2026), The View Africa, briefspike/ABC/SMH, and Martin Lumen's 4 Dec archive.
 Every item happened or was first reported on Friday 4 December 2026 (UTC) unless marked
 "reported Fri" / "as of Fri". Numbers use the outlet's own count; where two official
 counts differ, the page uses the count the story is known by (Kyiv: mayor 13).
@@ -67,5 +69,26 @@ counts differ, the page uses the count the story is known by (Kyiv: mayor 13).
 29. ASIA · PAKISTAN — Militants seize hostages at Reko Diq.
 30. MIDDLE EAST — Board of Peace demands aid supplies flow.
 
+## GRID, v2 additions (5 new one-liners)
+
+31. AFRICA · DRC — Rebels seize Luvungi in South Kivu, ~65 km north of Uvira,
+    after overnight clashes; thousands of civilians flee toward the Burundi
+    border. Source: AP via Africa in Brief (4 Dec 2026).
+32. AFRICA · SOUTH AFRICA — S&P Global raises foreign-currency rating to BB+
+    from BB and local-currency rating to investment-grade BBB- from BB+, the
+    country's highest ratings since 2017. Source: BusinessDay via Africa in
+    Brief (4 Dec 2026).
+33. AFRICA · NIGERIA — Economy grew 4.99% in Q3, up from 3.98% a year earlier,
+    the fastest pace in more than five years. Source: BusinessDay via Africa
+    in Brief (4 Dec 2026).
+34. OCEANIA · AUSTRALIA — Woolworths confirms cyber criminals accessed a
+    database of 14 million customers (names, birth dates, addresses, emails,
+    phone numbers, Rewards card numbers); no card, bank or password data.
+    Disclosed to the ASX Friday afternoon. Source: ABC / Sydney Morning
+    Herald via briefspike (4 Dec 2026). (Different story from the Woolworths
+    court ruling already in the grid.)
+35. AMERICAS · VENEZUELA — Opposition figure Edmundo González Urrutia returns
+    home from exile. Source: France 24 via Martin Lumen 4 Dec archive.
+
 ## Continent tally
-Europe 5 · Asia 7 · Middle East 6 · Americas 6 · Africa 2 · Oceania 3 · Markets 1 = 30.
+Europe 5 · Asia 7 · Middle East 6 · Americas 7 · Africa 5 · Oceania 4 · Markets 1 = 35.

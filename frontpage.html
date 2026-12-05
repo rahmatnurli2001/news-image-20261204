@@ -9,16 +9,16 @@
   body {
     font-family: Arial, Helvetica, sans-serif;
     background: #f7f2e7; color: #1a2433;
-    padding: 10px 14px 8px 14px;
+    padding: 8px 14px 6px 14px;
   }
   .serif { font-family: Georgia, 'Times New Roman', serif; }
 
   /* ---------- masthead ---------- */
   .mast {
     background: #0f2a46; color: #fff; border-radius: 4px;
-    padding: 10px 16px 8px 16px; display: flex;
+    padding: 8px 16px 6px 16px; display: flex;
     justify-content: space-between; align-items: center;
-    height: 96px;
+    height: 92px;
   }
   .mast h1 { font-size: 42px; line-height: 1.02; letter-spacing: 1px; font-weight: 700; }
   .mast .sub {
@@ -54,21 +54,21 @@
   .card h2 { font-size: 25px; line-height: 1.08; font-weight: 700; }
   .card p { font-size: 13.5px; line-height: 1.32; margin-top: 5px; color: #2c3846; }
   .card .src { font-size: 10px; color: #7a7466; margin-top: 5px; letter-spacing: 0.4px; }
-  .lead { flex: 1; height: 158px; }
-  .lead h2 { font-size: 25px; }
-  .med { flex: 1; height: 128px; }
-  .med h2 { font-size: 18px; line-height: 1.12; }
+  .lead { flex: 1; height: 152px; }
+  .lead h2 { font-size: 30px; }
+  .med { flex: 1; height: 126px; }
+  .med h2 { font-size: 19.5px; line-height: 1.12; }
   .med p { font-size: 12px; }
 
   /* ---------- map + continents strip ---------- */
   .strip {
     margin-top: 8px; background: #e9e2cf; border: 1px solid #d8d0bd;
-    border-radius: 3px; height: 96px; display: flex; align-items: center;
+    border-radius: 3px; height: 88px; display: flex; align-items: center;
     padding: 4px 12px; gap: 14px;
   }
-  .mapbox { flex: 0 0 240px; }
+  .mapbox { flex: 0 0 260px; }
   .mapbox canvas { display: block; }
-  .mapcap { font-size: 9.5px; color: #5c5545; margin-top: 2px; letter-spacing: 0.3px; }
+  .mapcap { font-size: 9px; color: #5c5545; margin-top: 2px; letter-spacing: 0.3px; }
   .chips { flex: 1; }
   .chips .line1 {
     font-size: 13px; font-weight: 700; letter-spacing: 1px; color: #0f2a46;
@@ -87,18 +87,18 @@
 
   /* ---------- grid ---------- */
   .gridhead {
-    margin-top: 8px; font-size: 12.5px; font-weight: 700; letter-spacing: 2px;
+    margin-top: 6px; font-size: 12.5px; font-weight: 700; letter-spacing: 2px;
     color: #0f2a46; text-transform: uppercase;
     border-bottom: 2px solid #0f2a46; padding-bottom: 3px;
   }
   .grid { display: flex; gap: 18px; margin-top: 2px; }
   .col { flex: 1; }
   .item {
-    display: flex; gap: 7px; padding: 3.5px 0 3px 0;
-    border-bottom: 1px solid #ddd5c2; font-size: 12.5px; line-height: 1.25;
+    display: flex; gap: 7px; padding: 3px 0 2.5px 0;
+    border-bottom: 1px solid #ddd5c2; font-size: 13px; line-height: 1.22;
   }
   .item b {
-    flex: 0 0 74px; font-size: 10px; letter-spacing: 0.8px;
+    flex: 0 0 72px; font-size: 10px; letter-spacing: 0.8px;
     text-transform: uppercase; padding-top: 2px; font-weight: 700;
   }
   .item span { color: #22303f; }
@@ -106,7 +106,7 @@
 
   /* ---------- footer ---------- */
   .foot {
-    margin-top: 6px; font-size: 10px; line-height: 1.4; color: #6b6558;
+    margin-top: 4px; font-size: 10px; line-height: 1.4; color: #6b6558;
     border-top: 1px solid #c9bfa5; padding-top: 5px;
   }
   .foot b { color: #0f2a46; }
@@ -118,7 +118,7 @@
   <div class="mast">
     <div>
       <h1 class="serif">THE WORLD IN ONE DAY</h1>
-      <div class="sub">World news front page &middot; 30 dated stories &middot; 6 continents</div>
+      <div class="sub">World news front page &middot; 35 dated stories &middot; 6 continents</div>
     </div>
     <div class="badge">
       <div class="d1">FRIDAY</div>
@@ -198,7 +198,7 @@
   <!-- MAP + CONTINENTS STRIP -->
   <div class="strip">
     <div class="mapbox">
-      <canvas id="map" width="240" height="68"></canvas>
+      <canvas id="map" width="260" height="64"></canvas>
       <div class="mapcap">PINS: KYIV &middot; WASHINGTON &middot; WAMENA &middot; HORMUZ &middot; DELHI &middot; SYDNEY &middot; TUNIS &middot; SEOUL</div>
     </div>
     <div class="chips">
@@ -207,9 +207,9 @@
         <span class="chip"><i style="background:#205081"></i>Europe 5</span>
         <span class="chip"><i style="background:#8a2f2f"></i>Asia 7</span>
         <span class="chip"><i style="background:#8a5a00"></i>Middle East 6</span>
-        <span class="chip"><i style="background:#2e6b34"></i>Americas 6</span>
-        <span class="chip"><i style="background:#6b4e1e"></i>Africa 2</span>
-        <span class="chip"><i style="background:#2f6b6b"></i>Oceania 3</span>
+        <span class="chip"><i style="background:#2e6b34"></i>Americas 7</span>
+        <span class="chip"><i style="background:#6b4e1e"></i>Africa 5</span>
+        <span class="chip"><i style="background:#2f6b6b"></i>Oceania 4</span>
       </div>
       <div class="stripnote">Every story on this page happened, or was first reported, on Friday 4 December 2026.</div>
     </div>
@@ -230,6 +230,9 @@
       <div class="item"><b class="am">Americas</b><span><b class="num">TSMC</b> adds $100bn US investment.</span></div>
       <div class="item"><b class="af">Africa</b><span>Migrant boat sinks off <b class="num">Tunisia</b>; 23 dead, incl. 4 children.</span></div>
       <div class="item"><b class="me">Mid. East</b><span><b class="num">Houthi</b> cruise missile intercepted 01:04 UTC.</span></div>
+      <div class="item"><b class="af">Africa</b><span><b class="num">DRC</b> rebels seize Luvungi; thousands flee to Burundi.</span></div>
+      <div class="item"><b class="af">Africa</b><span><b class="num">S&amp;P</b> lifts S. Africa to investment grade, first since 2017.</span></div>
+      <div class="item"><b class="oc">Oceania</b><span><b class="num">Woolworths</b> breach hits 14m customers&rsquo; data.</span></div>
     </div>
     <div class="col">
       <div class="item"><b class="me">Mid. East</b><span><b class="num">40 nations</b> target Russia&rsquo;s shadow fleet.</span></div>
@@ -243,13 +246,16 @@
       <div class="item"><b class="me">Mid. East</b><span>US <b class="num">F-16</b> down near Hormuz, pilot rescued (unconfirmed).</span></div>
       <div class="item"><b class="as">Asia</b><span>Militants seize hostages at <b class="num">Reko Diq</b>.</span></div>
       <div class="item"><b class="me">Mid. East</b><span><b class="num">Board of Peace</b> demands aid supplies flow.</span></div>
+      <div class="item"><b class="af">Africa</b><span><b class="num">Nigeria</b> GDP +4.99% in Q3, fastest in over five years.</span></div>
+      <div class="item"><b class="am">Americas</b><span><b class="num">Gonz&aacute;lez Urrutia</b> returns home from exile.</span></div>
     </div>
   </div>
 
   <!-- FOOTER -->
   <div class="foot">
     <b>Sources:</b> Reuters &middot; U.S. Bureau of Labor Statistics &middot; CNA &middot; CNBC &middot; Times of India &middot;
-    Reserve Bank of India &middot; Yonhap &middot; UNB &middot; Fox News &middot; Philstar &middot; AP &middot; CoinDesk.
+    Reserve Bank of India &middot; Yonhap &middot; UNB &middot; Fox News &middot; Philstar &middot; AP &middot; CoinDesk &middot;
+    BusinessDay &middot; ABC &middot; France 24.
     Figures as reported on the day; unverified claims are labelled. Dated stories only &mdash; Friday 4 December 2026.
   </div>
 
@@ -284,7 +290,7 @@
     for (var c = 0; c < C; c++) {
       if (rows[r][c] === '#') {
         cx.beginPath();
-        cx.arc((c + 0.5) * dx, (r + 0.5) * dy, 1.6, 0, 6.2832);
+        cx.arc((c + 0.5) * dx, (r + 0.5) * dy, 1.8, 0, 6.2832);
         cx.fill();
       }
     }
