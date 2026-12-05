@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The World in One Day — Friday 4 December 2026</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1024px; height: 1024px; overflow: hidden; }
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f7f2e7; color: #1a2433;
+    padding: 10px 14px 8px 14px;
+  }
+  .serif { font-family: Georgia, 'Times New Roman', serif; }
+
+  /* ---------- masthead ---------- */
+  .mast {
+    background: #0f2a46; color: #fff; border-radius: 4px;
+    padding: 10px 16px 8px 16px; display: flex;
+    justify-content: space-between; align-items: center;
+    height: 96px;
+  }
+  .mast h1 { font-size: 42px; line-height: 1.02; letter-spacing: 1px; font-weight: 700; }
+  .mast .sub {
+    font-size: 12.5px; letter-spacing: 2.2px; color: #d9c27a;
+    margin-top: 6px; text-transform: uppercase; font-weight: 700;
+  }
+  .badge {
+    border: 2px solid #d9c27a; border-radius: 4px; text-align: center;
+    padding: 8px 12px; flex: 0 0 auto; margin-left: 16px;
+  }
+  .badge .d1 { font-size: 13px; letter-spacing: 3px; color: #d9c27a; font-weight: 700; }
+  .badge .d2 { font-size: 30px; font-weight: 700; line-height: 1.05; }
+  .badge .d3 { font-size: 12px; letter-spacing: 2px; color: #cfe0f2; }
+
+  /* ---------- generic card ---------- */
+  .row { display: flex; gap: 10px; margin-top: 8px; }
+  .card {
+    background: #fffdf7; border: 1px solid #d8d0bd; border-radius: 3px;
+    padding: 10px 12px; position: relative; overflow: hidden;
+  }
+  .card::before {
+    content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px;
+    background: #0f2a46;
+  }
+  .card.red::before { background: #a61e22; }
+  .card.gold::before { background: #b98a2f; }
+  .tag {
+    font-size: 10.5px; font-weight: 700; letter-spacing: 1.6px;
+    text-transform: uppercase; margin-bottom: 4px;
+  }
+  .eu { color: #205081; } .as { color: #8a2f2f; } .me { color: #8a5a00; }
+  .am { color: #2e6b34; } .af { color: #6b4e1e; } .oc { color: #2f6b6b; } .mk { color: #555555; }
+  .card h2 { font-size: 25px; line-height: 1.08; font-weight: 700; }
+  .card p { font-size: 13.5px; line-height: 1.32; margin-top: 5px; color: #2c3846; }
+  .card .src { font-size: 10px; color: #7a7466; margin-top: 5px; letter-spacing: 0.4px; }
+  .lead { flex: 1; height: 158px; }
+  .lead h2 { font-size: 25px; }
+  .med { flex: 1; height: 128px; }
+  .med h2 { font-size: 18px; line-height: 1.12; }
+  .med p { font-size: 12px; }
+
+  /* ---------- map + continents strip ---------- */
+  .strip {
+    margin-top: 8px; background: #e9e2cf; border: 1px solid #d8d0bd;
+    border-radius: 3px; height: 96px; display: flex; align-items: center;
+    padding: 4px 12px; gap: 14px;
+  }
+  .mapbox { flex: 0 0 240px; }
+  .mapbox canvas { display: block; }
+  .mapcap { font-size: 9.5px; color: #5c5545; margin-top: 2px; letter-spacing: 0.3px; }
+  .chips { flex: 1; }
+  .chips .line1 {
+    font-size: 13px; font-weight: 700; letter-spacing: 1px; color: #0f2a46;
+    text-transform: uppercase; margin-bottom: 6px;
+  }
+  .chiprow { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip {
+    font-size: 11.5px; font-weight: 700; background: #fffdf7;
+    border: 1px solid #c9bfa5; border-radius: 12px; padding: 3px 9px;
+  }
+  .chip i {
+    display: inline-block; width: 8px; height: 8px; border-radius: 50%;
+    margin-right: 5px; vertical-align: 1px;
+  }
+  .stripnote { font-size: 10.5px; color: #5c5545; margin-top: 6px; }
+
+  /* ---------- grid ---------- */
+  .gridhead {
+    margin-top: 8px; font-size: 12.5px; font-weight: 700; letter-spacing: 2px;
+    color: #0f2a46; text-transform: uppercase;
+    border-bottom: 2px solid #0f2a46; padding-bottom: 3px;
+  }
+  .grid { display: flex; gap: 18px; margin-top: 2px; }
+  .col { flex: 1; }
+  .item {
+    display: flex; gap: 7px; padding: 3.5px 0 3px 0;
+    border-bottom: 1px solid #ddd5c2; font-size: 12.5px; line-height: 1.25;
+  }
+  .item b {
+    flex: 0 0 74px; font-size: 10px; letter-spacing: 0.8px;
+    text-transform: uppercase; padding-top: 2px; font-weight: 700;
+  }
+  .item span { color: #22303f; }
+  .item .num { color: #a61e22; font-weight: 700; }
+
+  /* ---------- footer ---------- */
+  .foot {
+    margin-top: 6px; font-size: 10px; line-height: 1.4; color: #6b6558;
+    border-top: 1px solid #c9bfa5; padding-top: 5px;
+  }
+  .foot b { color: #0f2a46; }
+</style>
+</head>
+<body>
+
+  <!-- MASTHEAD -->
+  <div class="mast">
+    <div>
+      <h1 class="serif">THE WORLD IN ONE DAY</h1>
+      <div class="sub">World news front page &middot; 30 dated stories &middot; 6 continents</div>
+    </div>
+    <div class="badge">
+      <div class="d1">FRIDAY</div>
+      <div class="d2 serif">4 DEC 2026</div>
+      <div class="d3">ALL TIMES UTC</div>
+    </div>
+  </div>
+
+  <!-- LEAD ROW: 2 big -->
+  <div class="row">
+    <div class="card lead">
+      <div class="tag eu">Europe &middot; Ukraine &middot; War</div>
+      <h2 class="serif">KYIV MOURNS 13</h2>
+      <p>Flags at half-mast Friday for 13 killed in the 2&ndash;3 Dec strikes; ballistic
+      missiles hit the capital again on Friday evening.</p>
+      <div class="src">REUTERS &middot; MAYOR: 13 DEAD &middot; PROSECUTOR: 14</div>
+    </div>
+    <div class="card lead red">
+      <div class="tag am">Americas &middot; USA &middot; Jobs</div>
+      <h2 class="serif">JOBS SHOCK: &minus;6,000</h2>
+      <p>November payrolls fell 6,000 vs +90,000 expected; jobless 4.0%. October cut
+      to 144,000, September to 3,000.</p>
+      <div class="src">U.S. BUREAU OF LABOR STATISTICS &middot; CNBC</div>
+    </div>
+  </div>
+
+  <!-- MEDIUM ROW: 3 -->
+  <div class="row">
+    <div class="card med">
+      <div class="tag as">Asia &middot; Indonesia &middot; Papua</div>
+      <h2 class="serif">PAPUA TOLL 62</h2>
+      <p>Police said Friday 62 dead (39 in Wamena), 69 injured, 11,111 displaced
+      after days of unrest.</p>
+      <div class="src">CNA</div>
+    </div>
+    <div class="card med gold">
+      <div class="tag me">Middle East &middot; Hormuz</div>
+      <h2 class="serif">3 TANKERS &ldquo;HIT MINES&rdquo;</h2>
+      <p>IRGC said Friday three tankers exploded since Thursday night; no ship
+      named, not independently verified.</p>
+      <div class="src">TIMES OF INDIA &middot; OILPRICE</div>
+    </div>
+    <div class="card med red">
+      <div class="tag am">Americas &middot; Markets</div>
+      <h2 class="serif">AI ROUT: NVIDIA &minus;7.8%</h2>
+      <p>Nasdaq &minus;2.37% after a report put OpenAI revenue ~20% below target;
+      Bitcoin broke below $50,000.</p>
+      <div class="src">CNBC &middot; COINDESK</div>
+    </div>
+  </div>
+
+  <!-- MEDIUM ROW 2: 3 -->
+  <div class="row">
+    <div class="card med">
+      <div class="tag as">Asia &middot; N. Korea / China</div>
+      <h2 class="serif">KIM HOME BY TRAIN</h2>
+      <p>Kim Jong Un returned Friday at dawn by armoured train from his first
+      state visit to China.</p>
+      <div class="src">UNB</div>
+    </div>
+    <div class="card med">
+      <div class="tag as">Asia &middot; India &middot; Economy</div>
+      <h2 class="serif">RBI HIKES TO 6.00%</h2>
+      <p>Reserve Bank of India raised the repo rate 50bp (5.50% &rarr; 6.00%), a
+      surprise; inflation 6.1%, growth 7.5%.</p>
+      <div class="src">RESERVE BANK OF INDIA</div>
+    </div>
+    <div class="card med">
+      <div class="tag eu">Europe &middot; Russia &middot; Sarov</div>
+      <h2 class="serif">SAROV BLAST KILLS 5</h2>
+      <p>Thursday-evening gunpowder blast at the Sarov nuclear centre, reported
+      Friday; officials say no radiation leak.</p>
+      <div class="src">FOX NEWS &middot; DAILY EXCELSIOR</div>
+    </div>
+  </div>
+
+  <!-- MAP + CONTINENTS STRIP -->
+  <div class="strip">
+    <div class="mapbox">
+      <canvas id="map" width="240" height="68"></canvas>
+      <div class="mapcap">PINS: KYIV &middot; WASHINGTON &middot; WAMENA &middot; HORMUZ &middot; DELHI &middot; SYDNEY &middot; TUNIS &middot; SEOUL</div>
+    </div>
+    <div class="chips">
+      <div class="line1">One day only &middot; Friday 4 December 2026 &middot; 6 continents</div>
+      <div class="chiprow">
+        <span class="chip"><i style="background:#205081"></i>Europe 5</span>
+        <span class="chip"><i style="background:#8a2f2f"></i>Asia 7</span>
+        <span class="chip"><i style="background:#8a5a00"></i>Middle East 6</span>
+        <span class="chip"><i style="background:#2e6b34"></i>Americas 6</span>
+        <span class="chip"><i style="background:#6b4e1e"></i>Africa 2</span>
+        <span class="chip"><i style="background:#2f6b6b"></i>Oceania 3</span>
+      </div>
+      <div class="stripnote">Every story on this page happened, or was first reported, on Friday 4 December 2026.</div>
+    </div>
+  </div>
+
+  <!-- GRID -->
+  <div class="gridhead">Also on Friday 4 December</div>
+  <div class="grid">
+    <div class="col">
+      <div class="item"><b class="eu">Europe</b><span><b class="num">Italy</b> &mdash; 24-hour general strike halts trains, flights, schools.</span></div>
+      <div class="item"><b class="oc">Oceania</b><span><b class="num">Sydney</b> bakes at 41.7&deg;C; total fire bans in force.</span></div>
+      <div class="item"><b class="am">Americas</b><span><b class="num">Bolton</b> gets 6 months in prison, Maryland.</span></div>
+      <div class="item"><b class="as">Asia</b><span><b class="num">Yoon</b> drone term cut 30 &rarr; 23 years on appeal.</span></div>
+      <div class="item"><b class="as">Asia</b><span><b class="num">Duterte</b> testifies at impeachment trial; vote 17 Dec.</span></div>
+      <div class="item"><b class="am">Americas</b><span><b class="num">Mercosur</b> chair passes to Milei in Montevideo.</span></div>
+      <div class="item"><b class="eu">Europe</b><span><b class="num">Sindarov</b> leads Gukesh 5&frac12;&ndash;3&frac12;; Game 9 drawn.</span></div>
+      <div class="item"><b class="am">Americas</b><span><b class="num">Canada</b> jobs +24,000, jobless 6.4%.</span></div>
+      <div class="item"><b class="am">Americas</b><span><b class="num">TSMC</b> adds $100bn US investment.</span></div>
+      <div class="item"><b class="af">Africa</b><span>Migrant boat sinks off <b class="num">Tunisia</b>; 23 dead, incl. 4 children.</span></div>
+      <div class="item"><b class="me">Mid. East</b><span><b class="num">Houthi</b> cruise missile intercepted 01:04 UTC.</span></div>
+    </div>
+    <div class="col">
+      <div class="item"><b class="me">Mid. East</b><span><b class="num">40 nations</b> target Russia&rsquo;s shadow fleet.</span></div>
+      <div class="item"><b class="mk">Markets</b><span><b class="num">Gold &minus;2.5%</b>, silver &minus;5.7% on Friday.</span></div>
+      <div class="item"><b class="as">Asia</b><span><b class="num">Kospi &minus;5.0%</b> as chip stocks plunge.</span></div>
+      <div class="item"><b class="oc">Oceania</b><span>Court: <b class="num">Woolworths</b> discounts misled shoppers.</span></div>
+      <div class="item"><b class="eu">Europe</b><span><b class="num">OSCE</b> ministers end Lugano meeting.</span></div>
+      <div class="item"><b class="oc">Oceania</b><span><b class="num">6 indigenous remains</b> head home after 134 years.</span></div>
+      <div class="item"><b class="af">Africa</b><span><b class="num">Cholera</b> cases hit a yearly high.</span></div>
+      <div class="item"><b class="me">Mid. East</b><span><b class="num">Hezbollah</b> supporters block Beirut roads.</span></div>
+      <div class="item"><b class="me">Mid. East</b><span>US <b class="num">F-16</b> down near Hormuz, pilot rescued (unconfirmed).</span></div>
+      <div class="item"><b class="as">Asia</b><span>Militants seize hostages at <b class="num">Reko Diq</b>.</span></div>
+      <div class="item"><b class="me">Mid. East</b><span><b class="num">Board of Peace</b> demands aid supplies flow.</span></div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="foot">
+    <b>Sources:</b> Reuters &middot; U.S. Bureau of Labor Statistics &middot; CNA &middot; CNBC &middot; Times of India &middot;
+    Reserve Bank of India &middot; Yonhap &middot; UNB &middot; Fox News &middot; Philstar &middot; AP &middot; CoinDesk.
+    Figures as reported on the day; unverified claims are labelled. Dated stories only &mdash; Friday 4 December 2026.
+  </div>
+
+<script>
+// Dotted world map: coarse equirectangular land mask (rows lat +77..-42, 56 cols lon -180..+180).
+(function () {
+  var rows = [
+    "........###......####.....##.......#..........#.....##..........",
+    "..####..########..####...###.....####..#####..############.####.",
+    "..#####.##########.###....#.....######.#######################",
+    "...####.###########.#.....#..#..####################..#######.",
+    ".......##########.....#......#########################...###..",
+    "........#########..........##########################....##..",
+    "........########..........#.####################..###...#...",
+    "......##########..........##################..###..##.......",
+    "......#########...........############..###..###............",
+    ".......#######............##########....#...####...........",
+    "........#####.............##########........#########......",
+    "...........####...........#########.........###########....",
+    "...........#####..........#########..........###########...",
+    "............####..........########..#........#########.....",
+    "............####..........########..#.........########.....",
+    "............###............######............#######.......",
+    "............###............####..............#####....##...",
+    "............##......................................##...",
+  ];
+  var cv = document.getElementById('map'), cx = cv.getContext('2d');
+  var W = cv.width, H = cv.height, R = rows.length, C = rows[0].length;
+  var dx = W / C, dy = H / R;
+  cx.fillStyle = '#0f2a46';
+  for (var r = 0; r < R; r++) {
+    for (var c = 0; c < C; c++) {
+      if (rows[r][c] === '#') {
+        cx.beginPath();
+        cx.arc((c + 0.5) * dx, (r + 0.5) * dy, 1.6, 0, 6.2832);
+        cx.fill();
+      }
+    }
+  }
+  // Pins: [lon, lat, color] — Kyiv, Washington, Wamena, Hormuz, Delhi, Sydney, Tunis, Seoul.
+  var pins = [
+    [30.5, 50.4, '#205081'], [-77.0, 38.9, '#2e6b34'], [138.9, -4.1, '#8a2f2f'],
+    [56.3, 26.6, '#8a5a00'], [77.2, 28.6, '#8a2f2f'], [151.2, -33.9, '#2f6b6b'],
+    [10.2, 36.8, '#6b4e1e'], [127.0, 37.5, '#8a2f2f'],
+  ];
+  pins.forEach(function (p) {
+    var x = (p[0] + 180) / 360 * W, y = (77 - p[1]) / 119 * H;
+    cx.fillStyle = '#a61e22';
+    cx.beginPath(); cx.arc(x, y, 3.4, 0, 6.2832); cx.fill();
+    cx.fillStyle = '#fffdf7';
+    cx.beginPath(); cx.arc(x, y, 1.4, 0, 6.2832); cx.fill();
+  });
+})();
+</script>
+</body>
+</html>
